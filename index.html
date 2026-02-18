@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison | Ecommerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="header-inner-content">
+            <h1 class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">Maison<span
+                    class="store">Store</span></h1>
+            <nav>
+                <ul>
+                    <li onclick="window.location.href='index.html'">Home</li>
+                    <li onclick="window.location.href='catalog.html'">Catálogo</li>
+                    <li onclick="window.location.href='catalog.html'">Roupas</li>
+                    <li onclick="window.location.href='catalog.html'">Calçados</li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="nav-icon-btn" title="Carrinho">🛒 <span class="cart-count">0</span></button>
+                <button class="nav-icon-btn" title="Menu">☰</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIDE MENU -->
+    <div id="menu-overlay" class="side-menu-overlay"></div>
+    <div id="side-menu" class="side-menu">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+            <h2>Menu</h2>
+            <button id="close-menu"
+                style="background:none; border:none; font-size:1.5rem; cursor:pointer;">&times;</button>
+        </div>
+        <nav>
+            <ul style="flex-direction:column; gap:1.5rem; align-items:flex-start;">
+                <li onclick="window.location.href='index.html'">Início</li>
+                <li onclick="window.location.href='catalog.html'">Catálogo Completo</li>
+                <li>Minha Conta</li>
+                <li>Meus Pedidos</li>
+                <li>Suporte</li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- HERO -->
+    <header>
+        <div class="header-inner-content">
+            <div class="header-bottom-side">
+
+                <div class="header-bottom-side-left">
+                    <h2 class="hero-title">
+                        Maison<span class="store">Store</span> 2026
+                    </h2>
+
+                    <p>
+                        Elegância atemporal para quem entende que estilo não é apenas aparência —
+                        é identidade, é presença, é posicionamento.
+                    </p>
+
+                    <button class="btn-primary" onclick="window.location.href='catalog.html'">Ver agora →</button>
+                </div>
+
+                <div class="header-bottom-side-right">
+                    <img src="Roupa1.jpg" alt="Look Maison">
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- COLEÇÃO -->
+    <section class="colecao">
+        <div class="header-inner-content">
+            <h2 class="section-title">Coleção Maison 2026</h2>
+            <div class="grid-imagens">
+                <img src="Roupa2.jpg" alt="">
+                <img src="Roupa3.jpg" alt="">
+                <img src="Roupa4.jpg" alt="">
+                <img src="Roupa5.jpg" alt="">
+            </div>
+
+            <div style="text-align: center;">
+                <button class="btn-secondary" onclick="window.location.href='catalog.html'">Ver Catálogo
+                    Completo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALORES -->
+    <section class="compromissos">
+        <div class="header-inner-content">
+            <h2 class="section-title">Nossos Compromissos</h2>
+            <div class="compromissos-container">
+                <div class="compromisso-item">
+                    <h3>Moda sem crueldade</h3>
+                    <p>Não utilizamos materiais de origem animal nem apoiamos práticas que envolvam maus-tratos.</p>
+                </div>
+                <div class="compromisso-item">
+                    <h3>Qualidade</h3>
+                    <p>Selecionamos peças que unem durabilidade, conforto e acabamento impecável.</p>
+                </div>
+                <div class="compromisso-item">
+                    <h3>Sustentabilidade</h3>
+                    <p>Trabalhamos com fornecedores que respeitam pessoas, processos e o meio ambiente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="experiencia" style="background-color: var(--light-color);">
+        <div class="header-inner-content">
+            <div class="header-bottom-side">
+                <div class="header-bottom-side-left">
+                    <h2 class="section-title" style="text-align: left; font-size: 3rem;">Mais do que vestir.<br>É
+                        presença.</h2>
+                    <p>Cada criação da Maison nasce da intenção. Não produzimos apenas roupas, mas sensações.</p>
+                    <a href="catalog.html" class="btn-primary">Descobrir a coleção</a>
+                </div>
+                <div class="header-bottom-side-right">
+                    <img src="ChatGPT%20Image%2018%20de%20fev.%20de%202026,%2011_04_31.png" alt="Experiência Maison"
+                        style="width: 100%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px 0; text-align: center; background: var(--dark-color); color: var(--white);">
+        <p>&copy; 2026 MaisonStore. Elegância e Identidade.</p>
+    </footer>
+
+    <script src="utils.js"></script>
+</body>
+
+</html>

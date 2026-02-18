@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo | MaisonStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="catalog-page">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="header-inner-content">
+            <h1 class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">Maison<span
+                    class="store">Store</span></h1>
+            <nav>
+                <ul>
+                    <li onclick="window.location.href='index.html'">Home</li>
+                    <li onclick="window.location.href='catalog.html'">Catálogo</li>
+                    <li onclick="window.location.href='catalog.html'">Roupas</li>
+                    <li onclick="window.location.href='catalog.html'">Calçados</li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="nav-icon-btn" title="Carrinho">🛒 <span class="cart-count">0</span></button>
+                <button class="nav-icon-btn" title="Menu">☰</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIDE MENU -->
+    <div id="menu-overlay" class="side-menu-overlay"></div>
+    <div id="side-menu" class="side-menu">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+            <h2>Menu</h2>
+            <button id="close-menu"
+                style="background:none; border:none; font-size:1.5rem; cursor:pointer;">&times;</button>
+        </div>
+        <nav>
+            <ul style="flex-direction:column; gap:1.5rem; align-items:flex-start;">
+                <li onclick="window.location.href='index.html'">Início</li>
+                <li onclick="window.location.href='catalog.html'">Catálogo Completo</li>
+                <li>Minha Conta</li>
+                <li>Meus Pedidos</li>
+                <li>Suporte</li>
+            </ul>
+        </nav>
+    </div>
+
+    <header class="catalog-header">
+        <div class="header-inner-content">
+            <h1>Nosso Catálogo Especializado</h1>
+            <p id="product-count" style="color: var(--secondary-color);">37 itens disponíveis</p>
+            <div class="search-container">
+                <input type="text" id="search-input"
+                    placeholder="O que você deseja buscar hoje? (ex: Blazer, Tênis...)">
+            </div>
+        </div>
+    </header>
+
+    <main class="header-inner-content">
+        <div id="product-grid" class="catalog-grid">
+            <!-- Products rendered via JS -->
+        </div>
+    </main>
+
+    <footer style="padding: 40px 0; text-align: center; border-top: 1px solid #eee; color: #888;">
+        <p>&copy; 2026 MaisonStore. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="utils.js"></script>
+    <script src="catalog.js"></script>
+</body>
+
+</html>

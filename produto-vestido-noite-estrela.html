@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vestido Noite Estrela | MaisonStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <div class="header-inner-content">
+            <h1 class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">Maison<span class="store">Store</span></h1>
+            <nav>
+                <ul>
+                    <li onclick="window.location.href='index.html'">Home</li>
+                    <li onclick="window.location.href='catalog.html'">CatÃ¡logo</li>
+                    <li onclick="window.location.href='catalog.html'">Roupas</li>
+                    <li onclick="window.location.href='catalog.html'">CalÃ§ados</li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="nav-icon-btn" title="Carrinho">ðŸ›’ <span class="cart-count">0</span></button>
+                <button class="nav-icon-btn" title="Menu">â˜°</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="menu-overlay" class="side-menu-overlay"></div>
+    <div id="side-menu" class="side-menu"></div>
+
+    <main class="header-inner-content">
+        <p style="padding:30px 0 0; font-size:0.8rem; color:#aaa;">
+            <a href="index.html" style="color:inherit; text-decoration:none;">Home</a> /
+            <a href="catalog.html" style="color:inherit; text-decoration:none;">CatÃ¡logo</a> /
+            Vestido Noite Estrela
+        </p>
+
+        <div class="product-details">
+            <div class="product-details-img">
+                <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80" alt="Vestido Noite Estrela" onerror="this.src='https://picsum.photos/seed/vestido-noite-estrela/800/900'">
+            </div>
+            <div class="product-details-info">
+                <p style="color:var(--primary-color); text-transform:uppercase; letter-spacing:2px; font-size:0.75rem; margin-bottom:0.8rem;">Roupas</p>
+                <h1>Vestido Noite Estrela</h1>
+                <p class="price" style="font-size:2rem; margin:1.2rem 0 2rem;">R$ 620,00</p>
+
+                <p style="color:#555; line-height:1.8; margin-bottom:2rem;">Vestido de festa com detalhes brilhantes. Perfeito para noites especiais e eventos de gala.</p>
+
+                <p style="font-size:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; margin-bottom:1rem;">Escolha o Tamanho</p>
+                <div class="size-picker" id="size-picker">
+                    <div class="size-btn" data-size="P">P</div>
+                    <div class="size-btn" data-size="M">M</div>
+                    <div class="size-btn" data-size="G">G</div>
+                </div>
+
+                <button id="add-to-cart-btn" class="btn-primary" style="width:100%; margin-top:2.5rem; padding:1.2rem;">
+                    Adicionar ao Carrinho
+                </button>
+
+                <div style="margin-top:2rem; padding:1.5rem; background:var(--light-color); font-size:0.85rem; color:#666; line-height:1.8;">
+                    âœ“ Frete grÃ¡tis acima de R$ 299<br>
+                    âœ“ Troca gratuita em atÃ© 30 dias<br>
+                    âœ“ Pagamento em atÃ© 12x sem juros
+                </div>
+            </div>
+        </div>
+
+        <section class="reviews-section">
+            <h2 style="font-size:1.4rem; font-weight:700; margin-bottom:2rem; text-transform:uppercase; letter-spacing:1px;">AvaliaÃ§Ãµes</h2>
+            <div class="review-card">
+                <p><strong>â­â­â­â­â­ Maria Silva</strong></p>
+                <p style="color:#666; font-size:0.9rem; margin-top:0.5rem;">"Qualidade impecÃ¡vel, o caimento ficou perfeito. Recomendo muito!"</p>
+            </div>
+            <div class="review-card">
+                <p><strong>â­â­â­â­ JoÃ£o Pedro</strong></p>
+                <p style="color:#666; font-size:0.9rem; margin-top:0.5rem;">"Entrega rÃ¡pida e produto muito bem embalado. A cor Ã© exatamente como na foto."</p>
+            </div>
+            <div class="review-card">
+                <p><strong>â­â­â­â­â­ Ana Luiza</strong></p>
+                <p style="color:#666; font-size:0.9rem; margin-top:0.5rem;">"Comprei o tamanho M e ficou perfeito. Material de altÃ­ssima qualidade!"</p>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding:60px 0; text-align:center; background:var(--dark-color); color:var(--white); margin-top:100px;">
+        <p style="font-size:0.8rem; letter-spacing:1px; opacity:0.8;">&copy; 2026 MAISONSTORE. ELEGÃ‚NCIA E IDENTIDADE.</p>
+    </footer>
+
+    <script src="utils.js"></script>
+    <script>
+        // Size picker
+        let selectedSize = null;
+        document.querySelectorAll('.size-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+                selectedSize = btn.dataset.size;
+            });
+        });
+
+        // Add to cart
+        document.getElementById('add-to-cart-btn').addEventListener('click', () => {
+            if (!selectedSize) {
+                showToast('Por favor, selecione um tamanho!');
+                return;
+            }
+            const product = {
+                id: 'vestido-noite-estrela',
+                name: 'Vestido Noite Estrela',
+                price: 'R$ 620,00',
+                image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80',
+                category: 'Roupas'
+            };
+            addToCart(product, selectedSize);
+        });
+    </script>
+</body>
+</html>

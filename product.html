@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produto | MaisonStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="header-inner-content">
+            <h1 class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">Maison<span
+                    class="store">Store</span></h1>
+            <nav>
+                <ul>
+                    <li onclick="window.location.href='index.html'">Home</li>
+                    <li onclick="window.location.href='catalog.html'">Catálogo</li>
+                    <li onclick="window.location.href='catalog.html'">Roupas</li>
+                    <li onclick="window.location.href='catalog.html'">Calçados</li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="nav-icon-btn" title="Carrinho">🛒 <span class="cart-count">0</span></button>
+                <button class="nav-icon-btn" title="Menu">☰</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIDE MENU -->
+    <div id="menu-overlay" class="side-menu-overlay"></div>
+    <div id="side-menu" class="side-menu">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+            <h2 style="text-transform:uppercase; letter-spacing:2px; font-size:1.2rem;">Menu</h2>
+            <button id="close-menu"
+                style="background:none; border:none; font-size:1.5rem; cursor:pointer;">&times;</button>
+        </div>
+        <nav>
+            <ul style="flex-direction:column; gap:1.5rem; align-items:flex-start;">
+                <li onclick="window.location.href='index.html'">Início</li>
+                <li onclick="window.location.href='catalog.html'">Catálogo Completo</li>
+                <li>Minha Conta</li>
+                <li>Meus Pedidos</li>
+                <li>Suporte</li>
+            </ul>
+        </nav>
+    </div>
+
+    <main class="header-inner-content">
+        <div id="product-container" class="product-details">
+            <!-- Loading... -->
+        </div>
+
+        <section class="reviews-section">
+            <h2 class="section-title" style="text-align:left; font-size:1.5rem; margin-bottom:2rem;">Avaliações de
+                Clientes</h2>
+            <div id="reviews-container">
+                <div class="review-card">
+                    <p><strong>⭐⭐⭐⭐⭐ Maria Silva</strong></p>
+                    <p style="color:#666; font-size:0.95rem; margin-top:0.5rem;">"Qualidade impecável, o caimento ficou
+                        perfeito. Recomendo muito!"</p>
+                </div>
+                <div class="review-card">
+                    <p><strong>⭐⭐⭐⭐ João Pedro</strong></p>
+                    <p style="color:#666; font-size:0.95rem; margin-top:0.5rem;">"Entrega rápida e produto muito bem
+                        embalado. A cor é exatamente como na foto."</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="padding: 60px 0; text-align: center; background: var(--dark-color); color: var(--white); margin-top:100px;">
+        <p style="font-size:0.8rem; letter-spacing:1px; opacity:0.8;">&copy; 2026 MAISONSTORE. ELEGÂNCIA E IDENTIDADE.
+        </p>
+    </footer>
+
+    <script src="utils.js"></script>
+    <script src="catalog.js"></script>
+    <script src="product.js"></script>
+</body>
+
+</html>
